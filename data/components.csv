@@ -1,0 +1,19 @@
+id,name,category,price,power,socket,memory_type,length,max_gpu_length,psu_power,form_factor
+1,AMD Ryzen 5 5600,cpu,10000.0,65.0,AM4,,,,,
+2,AMD Ryzen 5 7600,cpu,18000.0,65.0,AM5,,,,,
+3,Intel Core i5-12400F,cpu,12000.0,117.0,LGA1700,,,,,
+4,MSI B550-A PRO,motherboard,9000.0,40.0,AM4,DDR4,,,,ATX
+5,MSI PRO B650-P WIFI,motherboard,17000.0,40.0,AM5,DDR5,,,,ATX
+6,MSI PRO B660M-A DDR4,motherboard,11000.0,40.0,LGA1700,DDR4,,,,mATX
+7,Kingston Fury 16GB DDR4,ram,4000.0,5.0,,DDR4,,,,
+8,Kingston Fury 32GB DDR5,ram,10000.0,10.0,,DDR5,,,,
+9,MSI RTX 4060 Ventus 2X,gpu,30000.0,115.0,,,199,,,
+10,MSI RTX 4070 Ventus 3X,gpu,60000.0,200.0,,,308,,,
+11,Sapphire Pulse RX 6600,gpu,22000.0,132.0,,,193,,,
+12,DeepCool PK550D,psu,4500.0,0.0,,,,,550,
+13,DeepCool PK650D,psu,5500.0,0.0,,,,,650,
+14,Corsair RM750e,psu,11000.0,0.0,,,,,750,
+15,DeepCool CC560,case,5000.0,0.0,,,,370,,ATX
+16,DeepCool MATREXX 40,case,4000.0,0.0,,,,320,,mATX
+17,Kingston NV2 1TB,storage,5000.0,5.0,,,,,,
+18,Kingston NV2 500GB,storage,3000.0,5.0,,,,,,
